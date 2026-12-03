@@ -1,0 +1,122 @@
+# The one file that drives the profile README, the tiles and the site.
+# Edit this, push, and the profile-tiles Action regenerates everything. Schema: action/schema.json.
+# color: blue | green | purple | orange | pink | teal | red | yellow (optional; cycles in that order if left out)
+profile:
+  name: Hareesh Tummala
+  handle: tummala-hareesh
+  headline: "👋 I turn data into decisions, and ideas into products."
+  identities: ["📊 Data scientist", "🚀 Product builder", "🔭 Technology enthusiast"]
+  about: "Data scientist by training, builder by habit. I ship real apps on real data, and I learn in public: every course, notebook and side project lives here."
+  links: {}
+    # Uncomment once the file exists at tummala-hareesh.github.io/resume.pdf (site/public/resume.pdf):
+    # resume: /resume.pdf
+    # linkedin: https://www.linkedin.com/in/<your-handle>   ← add yours
+  site: https://tummala-hareesh.github.io
+
+projects:
+  - slug: openmedallion
+    name: openmedallion
+    emoji: "🏅"
+    color: yellow
+    status: source
+    tag: Data
+    problem: "Every data team hand-codes the same Bronze, Silver and Gold lakehouse layers from scratch."
+    what: "An open-source Python library that builds those pipelines from a short YAML description."
+    stack: [Python, Open-source tools]
+    flow: [bronze, silver, gold]
+    skills: [Python & data science, Data engineering & ETL]
+    live: https://tummala-hareesh.github.io/openmedallion/
+    code: https://github.com/tummala-hareesh/openmedallion
+    screenshots:
+      - {src: assets/openmedallion-1.webp, caption: "Docs home"}
+      - {src: assets/openmedallion-2.webp, caption: "Pipeline as a DAG"}
+      - {src: assets/openmedallion-3.webp, caption: "Scheduling with Kestra"}
+      - {src: assets/openmedallion-4.webp, caption: "Ask in plain English"}
+      - {src: assets/openmedallion-5.webp, caption: "Command cheatsheet"}
+    featured: true
+  - slug: lease
+    name: lease
+    emoji: "🏠"
+    color: blue
+    status: live
+    tag: Full-stack
+    problem: "Ontario landlords pay for tenant screening and lease paperwork that should be simple."
+    what: "A free, browser-only toolkit to screen applicants, fill Form 2229E and file LTB notices."
+    stack: [JavaScript, Browser-only, Private by design]
+    flow: [applicant, lease, PDF]
+    skills: [Web products, JavaScript]
+    live: https://tenant-screening-rose.vercel.app
+    code: https://github.com/tummala-hareesh/lease
+    screenshots:
+      - {src: assets/lease-1.webp, caption: "Get started"}
+      - {src: assets/lease-2.webp, caption: "Checks, one at a time"}
+      - {src: assets/lease-3.webp, caption: "Result: meets criteria"}
+      - {src: assets/lease-4.webp, caption: "Fake-document guide"}
+      - {src: assets/lease-5.webp, caption: "N4 7-day rule guide"}
+    featured: true
+  - slug: little-learners
+    name: little-learners
+    emoji: "🧸"
+    color: pink
+    status: live
+    tag: Kids app
+    problem: "Kids aged 3–6 learn by hearing and playing, but most learning apps expect them to read."
+    what: "Talking games for shapes, phonics and spelling that work offline, with no ads or tracking."
+    stack: [HTML, JavaScript, No ads or tracking]
+    flow: [listen, tap, learn]
+    skills: [Web products, JavaScript]
+    live: https://tummala-hareesh.github.io/little-learners/
+    code: https://github.com/tummala-hareesh/little-learners
+    screenshots:
+      - {src: assets/little-learners-1.webp, caption: "Pick a game"}
+      - {src: assets/little-learners-2.webp, caption: "Animal Explorers"}
+      - {src: assets/little-learners-3.webp, caption: "World Explorer"}
+      - {src: assets/little-learners-4.webp, caption: "Number Pals"}
+      - {src: assets/little-learners-5.webp, caption: "Cloud Makers"}
+    featured: true
+  - slug: virtual-bingo
+    name: virtual-bingo
+    emoji: "🎱"
+    color: purple
+    status: live
+    tag: Real-time
+    problem: "Party games usually need everyone in the same room, holding the same cards."
+    what: "Real-time browser bingo: the host shares a QR code and players join on their phones."
+    stack: [Node.js, Zero dependencies, Real-time]
+    flow: [host, QR, phones]
+    skills: [Web products, Backend & real-time]
+    live: https://virtual-bingo-pfgs.onrender.com
+    code: https://github.com/tummala-hareesh/virtual-bingo
+    wakes_slowly: true
+  - slug: parent-pulse
+    name: parent-pulse
+    emoji: "👪"
+    color: green
+    status: private
+    tag: Full-stack
+    problem: "Halton parents hunt across many sites for daycare spots, activities and deadlines."
+    what: "One app with daycare search, an activity directory and a calendar of sign-up deadlines."
+    stack: [FastAPI, HTMX, Neon, Polars]
+    flow: [scrape, clean, search]
+    skills: [Web products, Data engineering & ETL, Backend & real-time]
+  - slug: agent-megastar
+    name: agent-megastar
+    emoji: "🤖"
+    color: teal
+    status: private
+    tag: AI agents
+    problem: "Side projects stall in the gap between a good idea and a merged pull request."
+    what: "AI agents research, build and review each feature, and I approve every step from Telegram."
+    stack: [Python, Claude Code, GitHub, Telegram]
+    flow: [idea, build, review, PR]
+    skills: [LLMs & AI agents, Python & data science, CI/CD & automation]
+
+learning:
+  - {when: "2026", what: LLM Zoomcamp, note: "RAG, evaluation and agents, with notes in public.", repo: llm-zoomcamp-ht2026}
+  - {when: "2025", what: AWS re:Invent 2025, note: "Hands-on labs and notebooks."}
+  - {when: "2025", what: 5-Day AI Agents Intensive, note: "Kaggle × Google course on agent design.", repo: 5-Day-AI-Agents-Intensive-Course}
+  - {when: "2024", what: Data Engineering Zoomcamp, note: "Pipelines, warehousing, streaming."}
+  - {when: "2023", what: ML + MLOps Zoomcamps, note: "From notebook to deployed model."}
+  - {when: "2019", what: Reflections series, note: "Git, SQL, Pandas notes from day one.", repo: Reflections-SQL}
+
+now: [Claude Code agents, Multi-agent pipelines, Lakehouse design, Polars, HTMX, Real-time web]

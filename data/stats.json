@@ -1,0 +1,52 @@
+{
+  "as_of": "2026-12-03",
+  "kpis": [
+    {
+      "key": "contributions",
+      "label": "contributions in 2026",
+      "value": 609
+    },
+    {
+      "key": "pull_requests",
+      "label": "pull requests in 2026",
+      "value": 53
+    },
+    {
+      "key": "repos",
+      "label": "public repos",
+      "value": 26
+    },
+    {
+      "key": "live_products",
+      "label": "products live today",
+      "value": 4
+    }
+  ],
+  "per_year": {
+    "2019": 3,
+    "2020": 8,
+    "2021": 2,
+    "2022": 2,
+    "2023": 1,
+    "2025": 3,
+    "2026": 7
+  },
+  "languages": [
+    [
+      "Jupyter Notebook",
+      13
+    ],
+    [
+      "HTML",
+      5
+    ],
+    [
+      "Python",
+      4
+    ],
+    [
+      "JavaScript",
+      1
+    ]
+  ]
+}
