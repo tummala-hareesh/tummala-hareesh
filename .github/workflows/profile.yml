@@ -1,0 +1,41 @@
+# Regenerates README.md, tiles/ and data/ from projects.yml.
+# Runs when projects.yml or assets/ change (never on its own output), weekly for fresh stats and a link check, and by hand.
+name: profile
+on:
+  push:
+    branches: [main]
+    paths: [projects.yml, "assets/**"]
+  schedule:
+    - cron: "17 6 * * 0"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: profile
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      # The denylist names private repos, so it lives in a secret, never in this public repo.
+      - name: Write the denylist from the PROFILE_DENYLIST secret
+        env:
+          DENYLIST: ${{ secrets.PROFILE_DENYLIST }}
+        run: |
+          if [ -n "$DENYLIST" ]; then printf '%s\n' "$DENYLIST" > denylist.txt; fi
+      - uses: tummala-hareesh/profile-tiles@v1
+        with:
+          config: projects.yml
+          out: .
+          stats: "true"
+          check-links: ${{ github.event_name == 'schedule' }}
+      - name: Commit generated files
+        if: ${{ !cancelled() }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md tiles data
+          if git diff --cached --quiet; then echo "Nothing changed."; exit 0; fi
+          git commit -m "chore: regenerate profile [skip ci]"
+          git push
