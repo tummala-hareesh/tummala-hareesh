@@ -360,12 +360,12 @@
     "Real-time web"
   ],
   "stats": {
-    "as_of": "2026-12-03",
+    "as_of": "2026-12-04",
     "kpis": [
       {
         "key": "contributions",
         "label": "contributions in 2026",
-        "value": 609
+        "value": 616
       },
       {
         "key": "pull_requests",
@@ -375,7 +375,7 @@
       {
         "key": "repos",
         "label": "public repos",
-        "value": 26
+        "value": 29
       },
       {
         "key": "live_products",
@@ -390,7 +390,7 @@
       "2022": 2,
       "2023": 1,
       "2025": 3,
-      "2026": 7
+      "2026": 10
     },
     "languages": [
       [
@@ -403,10 +403,14 @@
       ],
       [
         "Python",
-        4
+        5
       ],
       [
         "JavaScript",
+        1
+      ],
+      [
+        "TypeScript",
         1
       ]
     ]
