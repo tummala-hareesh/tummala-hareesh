@@ -1,15 +1,15 @@
 {
-  "as_of": "2026-12-04",
+  "as_of": "2026-12-06",
   "kpis": [
     {
       "key": "contributions",
       "label": "contributions in 2026",
-      "value": 616
+      "value": 652
     },
     {
       "key": "pull_requests",
       "label": "pull requests in 2026",
-      "value": 53
+      "value": 57
     },
     {
       "key": "repos",
