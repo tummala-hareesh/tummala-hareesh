@@ -360,22 +360,22 @@
     "Real-time web"
   ],
   "stats": {
-    "as_of": "2026-12-13",
+    "as_of": "2026-12-20",
     "kpis": [
       {
         "key": "contributions",
         "label": "contributions in 2026",
-        "value": 652
+        "value": 824
       },
       {
         "key": "pull_requests",
         "label": "pull requests in 2026",
-        "value": 57
+        "value": 78
       },
       {
         "key": "repos",
         "label": "public repos",
-        "value": 29
+        "value": 30
       },
       {
         "key": "live_products",
@@ -390,7 +390,7 @@
       "2022": 2,
       "2023": 1,
       "2025": 3,
-      "2026": 10
+      "2026": 11
     },
     "languages": [
       [
