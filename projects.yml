@@ -55,7 +55,7 @@ projects:
       - {src: assets/lease-5.webp, caption: "N4 7-day rule guide"}
     featured: true
   - slug: little-learners
-    name: little-learners
+    name: little-wonderhands
     emoji: "🧸"
     color: pink
     status: live
@@ -65,8 +65,8 @@ projects:
     stack: [HTML, JavaScript, No ads or tracking]
     flow: [listen, tap, learn]
     skills: [Web products, JavaScript]
-    live: https://tummala-hareesh.github.io/little-learners/
-    code: https://github.com/tummala-hareesh/little-learners
+    live: https://tummala-hareesh.github.io/little-wonderhands/
+    code: https://github.com/tummala-hareesh/little-wonderhands
     screenshots:
       - {src: assets/little-learners-1.webp, caption: "Pick a game"}
       - {src: assets/little-learners-2.webp, caption: "Animal Explorers"}
