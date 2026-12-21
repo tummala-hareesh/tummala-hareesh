@@ -121,7 +121,7 @@
     },
     {
       "slug": "little-learners",
-      "name": "little-learners",
+      "name": "little-wonderhands",
       "emoji": "🧸",
       "color": "pink",
       "status": "live",
@@ -142,8 +142,8 @@
         "Web products",
         "JavaScript"
       ],
-      "live": "https://tummala-hareesh.github.io/little-learners/",
-      "code": "https://github.com/tummala-hareesh/little-learners",
+      "live": "https://tummala-hareesh.github.io/little-wonderhands/",
+      "code": "https://github.com/tummala-hareesh/little-wonderhands",
       "screenshots": [
         {
           "src": "assets/little-learners-1.webp",
@@ -168,8 +168,8 @@
       ],
       "featured": true,
       "tiles": {
-        "dark": "tiles/little-learners-dark-fab191e6.svg",
-        "light": "tiles/little-learners-light-7aa9dd70.svg"
+        "dark": "tiles/little-learners-dark-2436a3d9.svg",
+        "light": "tiles/little-learners-light-ba662709.svg"
       }
     },
     {
@@ -360,12 +360,12 @@
     "Real-time web"
   ],
   "stats": {
-    "as_of": "2026-12-20",
+    "as_of": "2026-12-21",
     "kpis": [
       {
         "key": "contributions",
         "label": "contributions in 2026",
-        "value": 824
+        "value": 826
       },
       {
         "key": "pull_requests",
