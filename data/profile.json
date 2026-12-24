@@ -62,8 +62,8 @@
       ],
       "featured": true,
       "tiles": {
-        "dark": "tiles/openmedallion-dark-8dbcfafb.svg",
-        "light": "tiles/openmedallion-light-084187b5.svg"
+        "dark": "tiles/openmedallion-dark-11bf2526.svg",
+        "light": "tiles/openmedallion-light-42bf31e4.svg"
       }
     },
     {
@@ -168,8 +168,8 @@
       ],
       "featured": true,
       "tiles": {
-        "dark": "tiles/little-learners-dark-b4247a06.svg",
-        "light": "tiles/little-learners-light-1cbcbada.svg"
+        "dark": "tiles/little-learners-dark-850bc8bf.svg",
+        "light": "tiles/little-learners-light-51dc39c1.svg"
       }
     },
     {
@@ -213,8 +213,8 @@
       ],
       "wakes_slowly": true,
       "tiles": {
-        "dark": "tiles/virtual-bingo-dark-00e4d832.svg",
-        "light": "tiles/virtual-bingo-light-3edf8625.svg"
+        "dark": "tiles/virtual-bingo-dark-7229aa35.svg",
+        "light": "tiles/virtual-bingo-light-11522680.svg"
       }
     },
     {
@@ -258,8 +258,8 @@
         }
       ],
       "tiles": {
-        "dark": "tiles/parent-pulse-dark-d872d041.svg",
-        "light": "tiles/parent-pulse-light-2b7b8e5e.svg"
+        "dark": "tiles/parent-pulse-dark-56bfe561.svg",
+        "light": "tiles/parent-pulse-light-2bf0ae06.svg"
       }
     },
     {
