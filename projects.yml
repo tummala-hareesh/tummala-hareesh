@@ -45,7 +45,7 @@ projects:
     stack: [JavaScript, Browser-only, Private by design]
     flow: [applicant, lease, PDF]
     skills: [Web products, JavaScript]
-    live: https://tenant-screening-rose.vercel.app
+    live: https://lease-ontario.vercel.app
     code: https://github.com/tummala-hareesh/lease
     screenshots:
       - {src: assets/lease-1.webp, caption: "Documents in, lease out"}
@@ -65,7 +65,7 @@ projects:
     stack: [HTML, JavaScript, No ads or tracking]
     flow: [listen, tap, learn]
     skills: [Web products, JavaScript]
-    live: https://tummala-hareesh.github.io/little-wonderhands/
+    live: https://little-wonderhands.vercel.app/
     code: https://github.com/tummala-hareesh/little-wonderhands
     screenshots:
       - {src: assets/little-learners-1.webp, caption: "Pick a game"}
@@ -103,6 +103,7 @@ projects:
     stack: [FastAPI, HTMX, Neon, Polars]
     flow: [scrape, clean, search]
     skills: [Web products, Data engineering & ETL, Backend & real-time]
+    live: https://parent-pulse-halton.vercel.app/
     screenshots:
       - {src: assets/parent-pulse-1.webp, caption: "Never miss a deadline"}
       - {src: assets/parent-pulse-2.webp, caption: "How it works"}

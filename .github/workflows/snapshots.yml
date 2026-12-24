@@ -13,7 +13,8 @@ concurrency:
   cancel-in-progress: false
 jobs:
   capture:
-    runs-on: ubuntu-latest
+    # Pinned: "latest" can move to a release the pinned Playwright does not support yet.
+    runs-on: ubuntu-24.04
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4

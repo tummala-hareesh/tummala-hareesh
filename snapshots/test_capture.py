@@ -26,6 +26,13 @@ class CaptureTest(unittest.TestCase):
         used = [s["src"].removeprefix("assets/") for p in projects for s in p.get("screenshots", [])]
         self.assertCountEqual(used, [s["file"] for s in capture.load()])
 
+    def test_snapshots_come_from_the_address_the_card_links_to(self):
+        projects = yaml.safe_load((ROOT / "projects.yml").read_text())["projects"]
+        urls = {s["file"]: s["url"] for s in capture.load()}
+        for p in projects:
+            for s in p.get("screenshots", []):
+                self.assertTrue(urls[s["src"].removeprefix("assets/")].startswith(p.get("live", "missing")), p["slug"])
+
     def test_recipes_are_complete(self):
         for s in capture.load():
             self.assertTrue(s["url"].startswith("https://"), s)
