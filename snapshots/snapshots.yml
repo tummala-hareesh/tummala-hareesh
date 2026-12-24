@@ -1,0 +1,29 @@
+# What the monthly snapshot run photographs. Captions and order live in ../projects.yml.
+# file:   the image in assets/ to replace     url:    the public page to open
+# steps:  buttons to click first, by name     scroll: CSS selector to bring to the top
+# expect: text that must be visible, or the old image is kept and the run is marked failed
+- {file: openmedallion-1.webp, url: "https://tummala-hareesh.github.io/openmedallion/", expect: "Why OpenMedallion?"}
+- {file: openmedallion-2.webp, url: "https://tummala-hareesh.github.io/openmedallion/concepts/architecture/", scroll: "#the-hamilton-dag", expect: "The Hamilton DAG"}
+- {file: openmedallion-3.webp, url: "https://tummala-hareesh.github.io/openmedallion/guides/kestra/", expect: "Scheduling with Kestra"}
+- {file: openmedallion-4.webp, url: "https://tummala-hareesh.github.io/openmedallion/guides/rag-accuracy/", expect: "RAG Accuracy"}
+- {file: openmedallion-5.webp, url: "https://tummala-hareesh.github.io/openmedallion/reference/command-cheatsheet/", expect: "Command Cheatsheet"}
+
+- {file: lease-1.webp, url: "https://lease-ontario.vercel.app/", expect: "Start a screening"}
+- {file: lease-2.webp, url: "https://lease-ontario.vercel.app/", scroll: "#screening", expect: "Same checks"}
+- {file: lease-3.webp, url: "https://lease-ontario.vercel.app/", scroll: "#signing", expect: "The lease writes itself"}
+- {file: lease-4.webp, url: "https://lease-ontario.vercel.app/guides/spot-fake-documents", expect: "signs a rental document"}
+- {file: lease-5.webp, url: "https://lease-ontario.vercel.app/guides/n4-7-day-rule", expect: "Your N4"}
+
+- {file: little-learners-1.webp, url: "https://little-wonderhands.vercel.app/", expect: "Little Wonderhands"}
+- {file: little-learners-2.webp, url: "https://little-wonderhands.vercel.app/", steps: ["Animal Explorers", "Play", "Start"], expect: "Help me"}
+- {file: little-learners-3.webp, url: "https://little-wonderhands.vercel.app/", steps: ["World Explorer", "Play", "Start"], expect: "Help me"}
+- {file: little-learners-4.webp, url: "https://little-wonderhands.vercel.app/", steps: ["Number Pals", "Play", "Start"], expect: "Help me"}
+- {file: little-learners-5.webp, url: "https://little-wonderhands.vercel.app/", steps: ["Test It Lab", "Play", "Start"], expect: "Help me"}
+
+- {file: virtual-bingo-1.webp, url: "https://virtual-bingo-pfgs.onrender.com/", expect: "I'm a Player"}
+- {file: virtual-bingo-2.webp, url: "https://virtual-bingo-pfgs.onrender.com/admin", expect: "Open Lobby"}
+- {file: virtual-bingo-3.webp, url: "https://virtual-bingo-pfgs.onrender.com/guide", expect: "How to Play Virtual Bingo"}
+
+- {file: parent-pulse-1.webp, url: "https://parent-pulse-halton.vercel.app/", expect: "Count me in"}
+- {file: parent-pulse-2.webp, url: "https://parent-pulse-halton.vercel.app/", scroll: "#how", expect: "How it works"}
+- {file: parent-pulse-3.webp, url: "https://parent-pulse-halton.vercel.app/", scroll: "#what", expect: "Halton deadline calendar"}

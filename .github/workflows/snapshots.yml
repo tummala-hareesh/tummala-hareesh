@@ -1,0 +1,43 @@
+# Takes fresh screenshots of every live project on the 1st of each month (and by hand), then rebuilds the profile.
+# What gets photographed: snapshots/snapshots.yml. If a site is down its old image stays and the run is marked failed.
+name: snapshots
+on:
+  schedule:
+    - cron: "41 6 1 * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: snapshots
+  cancel-in-progress: false
+jobs:
+  capture:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install --quiet -r snapshots/requirements.txt
+      - run: python -m playwright install --with-deps chromium
+      - run: sudo apt-get install -y --no-install-recommends fonts-noto-color-emoji
+      - run: python -m unittest discover -s snapshots
+      - name: Take the snapshots
+        id: capture
+        run: python snapshots/capture.py
+      - name: Commit them and rebuild the profile
+        if: ${{ !cancelled() && steps.capture.outcome != 'skipped' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets
+          if git diff --cached --quiet; then echo "Nothing changed."; exit 0; fi
+          git commit -m "chore: monthly project snapshots"
+          git pull --rebase
+          git push
+          # A push made with this token starts no other workflow, so ask for the rebuild.
+          gh workflow run profile.yml

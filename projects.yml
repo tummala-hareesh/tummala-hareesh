@@ -48,9 +48,9 @@ projects:
     live: https://tenant-screening-rose.vercel.app
     code: https://github.com/tummala-hareesh/lease
     screenshots:
-      - {src: assets/lease-1.webp, caption: "Get started"}
-      - {src: assets/lease-2.webp, caption: "Checks, one at a time"}
-      - {src: assets/lease-3.webp, caption: "Result: meets criteria"}
+      - {src: assets/lease-1.webp, caption: "Documents in, lease out"}
+      - {src: assets/lease-2.webp, caption: "Same checks for everyone"}
+      - {src: assets/lease-3.webp, caption: "The lease fills itself"}
       - {src: assets/lease-4.webp, caption: "Fake-document guide"}
       - {src: assets/lease-5.webp, caption: "N4 7-day rule guide"}
     featured: true
@@ -72,7 +72,7 @@ projects:
       - {src: assets/little-learners-2.webp, caption: "Animal Explorers"}
       - {src: assets/little-learners-3.webp, caption: "World Explorer"}
       - {src: assets/little-learners-4.webp, caption: "Number Pals"}
-      - {src: assets/little-learners-5.webp, caption: "Cloud Makers"}
+      - {src: assets/little-learners-5.webp, caption: "Test It Lab"}
     featured: true
   - slug: virtual-bingo
     name: virtual-bingo
@@ -87,6 +87,10 @@ projects:
     skills: [Web products, Backend & real-time]
     live: https://virtual-bingo-pfgs.onrender.com
     code: https://github.com/tummala-hareesh/virtual-bingo
+    screenshots:
+      - {src: assets/virtual-bingo-1.webp, caption: "Host or play"}
+      - {src: assets/virtual-bingo-2.webp, caption: "Open a lobby"}
+      - {src: assets/virtual-bingo-3.webp, caption: "How to play"}
     wakes_slowly: true
   - slug: parent-pulse
     name: parent-pulse
@@ -99,6 +103,10 @@ projects:
     stack: [FastAPI, HTMX, Neon, Polars]
     flow: [scrape, clean, search]
     skills: [Web products, Data engineering & ETL, Backend & real-time]
+    screenshots:
+      - {src: assets/parent-pulse-1.webp, caption: "Never miss a deadline"}
+      - {src: assets/parent-pulse-2.webp, caption: "How it works"}
+      - {src: assets/parent-pulse-3.webp, caption: "What you'll get"}
   - slug: agent-megastar
     name: agent-megastar
     emoji: "🤖"
