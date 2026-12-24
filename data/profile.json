@@ -62,8 +62,8 @@
       ],
       "featured": true,
       "tiles": {
-        "dark": "tiles/openmedallion-dark-61da9da3.svg",
-        "light": "tiles/openmedallion-light-e084b02a.svg"
+        "dark": "tiles/openmedallion-dark-8dbcfafb.svg",
+        "light": "tiles/openmedallion-light-084187b5.svg"
       }
     },
     {
@@ -94,15 +94,15 @@
       "screenshots": [
         {
           "src": "assets/lease-1.webp",
-          "caption": "Get started"
+          "caption": "Documents in, lease out"
         },
         {
           "src": "assets/lease-2.webp",
-          "caption": "Checks, one at a time"
+          "caption": "Same checks for everyone"
         },
         {
           "src": "assets/lease-3.webp",
-          "caption": "Result: meets criteria"
+          "caption": "The lease fills itself"
         },
         {
           "src": "assets/lease-4.webp",
@@ -115,8 +115,8 @@
       ],
       "featured": true,
       "tiles": {
-        "dark": "tiles/lease-dark-a99b635d.svg",
-        "light": "tiles/lease-light-e3837beb.svg"
+        "dark": "tiles/lease-dark-a2647667.svg",
+        "light": "tiles/lease-light-2d90e885.svg"
       }
     },
     {
@@ -163,13 +163,13 @@
         },
         {
           "src": "assets/little-learners-5.webp",
-          "caption": "Cloud Makers"
+          "caption": "Test It Lab"
         }
       ],
       "featured": true,
       "tiles": {
-        "dark": "tiles/little-learners-dark-2436a3d9.svg",
-        "light": "tiles/little-learners-light-ba662709.svg"
+        "dark": "tiles/little-learners-dark-b4247a06.svg",
+        "light": "tiles/little-learners-light-1cbcbada.svg"
       }
     },
     {
@@ -197,10 +197,24 @@
       ],
       "live": "https://virtual-bingo-pfgs.onrender.com",
       "code": "https://github.com/tummala-hareesh/virtual-bingo",
+      "screenshots": [
+        {
+          "src": "assets/virtual-bingo-1.webp",
+          "caption": "Host or play"
+        },
+        {
+          "src": "assets/virtual-bingo-2.webp",
+          "caption": "Open a lobby"
+        },
+        {
+          "src": "assets/virtual-bingo-3.webp",
+          "caption": "How to play"
+        }
+      ],
       "wakes_slowly": true,
       "tiles": {
-        "dark": "tiles/virtual-bingo-dark-53226439.svg",
-        "light": "tiles/virtual-bingo-light-4b34b5e2.svg"
+        "dark": "tiles/virtual-bingo-dark-00e4d832.svg",
+        "light": "tiles/virtual-bingo-light-3edf8625.svg"
       }
     },
     {
@@ -228,9 +242,23 @@
         "Data engineering & ETL",
         "Backend & real-time"
       ],
+      "screenshots": [
+        {
+          "src": "assets/parent-pulse-1.webp",
+          "caption": "Never miss a deadline"
+        },
+        {
+          "src": "assets/parent-pulse-2.webp",
+          "caption": "How it works"
+        },
+        {
+          "src": "assets/parent-pulse-3.webp",
+          "caption": "What you'll get"
+        }
+      ],
       "tiles": {
-        "dark": "tiles/parent-pulse-dark-3cd6b8cd.svg",
-        "light": "tiles/parent-pulse-light-3707295b.svg"
+        "dark": "tiles/parent-pulse-dark-d872d041.svg",
+        "light": "tiles/parent-pulse-light-2b7b8e5e.svg"
       }
     },
     {
@@ -360,17 +388,17 @@
     "Real-time web"
   ],
   "stats": {
-    "as_of": "2026-12-21",
+    "as_of": "2026-12-24",
     "kpis": [
       {
         "key": "contributions",
         "label": "contributions in 2026",
-        "value": 826
+        "value": 1091
       },
       {
         "key": "pull_requests",
         "label": "pull requests in 2026",
-        "value": 78
+        "value": 99
       },
       {
         "key": "repos",
@@ -398,11 +426,11 @@
         13
       ],
       [
-        "HTML",
-        5
+        "Python",
+        6
       ],
       [
-        "Python",
+        "HTML",
         5
       ],
       [
